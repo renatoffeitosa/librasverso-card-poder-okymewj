@@ -1,0 +1,1 @@
+# librasverso-card-poder-okymewj
